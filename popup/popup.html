@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mirror Coach</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <div class="app">
+      <header class="header">
+        <div class="brand">
+          <span class="brand-dot" id="brandDot"></span>
+          <span class="brand-title">Mirror Coach</span>
+        </div>
+        <label class="switch" title="Enable or disable Mirror Coach">
+          <input type="checkbox" id="enabledToggle" />
+          <span class="slider"></span>
+        </label>
+      </header>
+
+      <section class="progress-card">
+        <div class="progress-top">
+          <div>
+            <div class="eyebrow">Today's practice</div>
+            <div class="progress-count" id="progressCount">0 / 5</div>
+          </div>
+          <span class="badge" id="statusBadge">Active</span>
+        </div>
+        <div class="progress-track">
+          <div class="progress-fill" id="progressFill"></div>
+        </div>
+        <div class="tab-status" id="tabStatus">Checking current tab…</div>
+      </section>
+
+      <button type="button" class="action-btn" id="armNowBtn" disabled>
+        <span>Catch next phrase</span>
+        <kbd>Alt+M</kbd>
+      </button>
+
+      <section class="settings">
+        <div class="setting-row">
+          <span class="setting-label">Nudge every</span>
+          <div class="segmented" data-setting="intervalMinutes">
+            <button type="button" data-value="1">1m</button>
+            <button type="button" data-value="3">3m</button>
+            <button type="button" data-value="5">5m</button>
+            <button type="button" data-value="10">10m</button>
+          </div>
+        </div>
+
+        <div class="setting-row">
+          <span class="setting-label">Daily goal</span>
+          <div class="segmented" data-setting="dailyGoal">
+            <button type="button" data-value="3">3</button>
+            <button type="button" data-value="5">5</button>
+            <button type="button" data-value="10">10</button>
+            <button type="button" data-value="0">∞</button>
+          </div>
+        </div>
+
+        <div class="setting-row">
+          <span class="setting-label">Slow replay</span>
+          <div class="segmented" data-setting="slowRate">
+            <button type="button" data-value="0.75">0.75×</button>
+            <button type="button" data-value="0.8">0.8×</button>
+            <button type="button" data-value="0.85">0.85×</button>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <button type="button" class="link-btn" id="muteTodayBtn">Mute for today</button>
+        <span class="footer-note">Local only · YouTube CC</span>
+      </footer>
+    </div>
+
+    <script src="../src/storage.js"></script>
+    <script src="popup.js"></script>
+  </body>
+</html>
