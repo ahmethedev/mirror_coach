@@ -53,3 +53,8 @@ node tests/run-tests.js
 
 - Add `src/adapters/netflix.js` and `src/adapters/prime.js` using the same adapter contract.
 - Optional local microphone recording (`MediaRecorder`) to compare your intonation right after the original clip.
+
+
+## License
+
+[MIT](LICENSE)
